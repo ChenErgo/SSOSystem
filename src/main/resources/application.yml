@@ -1,0 +1,15 @@
+server:
+  port: 9000
+
+spring:
+  application:
+    name: sso-system
+  datasource:
+    url: jdbc:postgresql://localhost:5432/chenergou
+    username: chenergou
+    password: 00000000
+    driver-class-name: org.postgresql.Driver
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
